@@ -1,0 +1,54 @@
+# Built application files
+*.apk
+*.aar
+*.ap_
+*.aab
+
+# Files for the ART/Dalvik VM
+*.dex
+
+# Java class files
+*.class
+
+# Generated files
+bin/
+gen/
+out/
+release/
+build/
+**/build/
+
+# Gradle files
+.gradle/
+gradle-app.setting
+!gradle-wrapper.jar
+!gradle-wrapper.properties
+
+# Local configuration (contains SDK path)
+local.properties
+
+# Keystore files (NEVER commit secrets)
+*.jks
+*.keystore
+
+# Android Studio / IntelliJ IDEA
+*.iml
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/caches/
+.idea/libraries/
+.idea/assetWizardSettings.xml
+.idea/navEditor.xml
+.idea/gradle.xml
+.idea/misc.xml
+.idea/modules.xml
+.idea/deploymentTargetSelector.xml
+.idea/shelf/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
