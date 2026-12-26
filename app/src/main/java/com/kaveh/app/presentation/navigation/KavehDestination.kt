@@ -62,12 +62,13 @@ sealed class KavehDestination(
     )
 
     companion object {
-        val bottomTabs = listOf(
-            Dashboard,
-            Orders,
-            Inventory,
-            Finance,
-            Workers
-        )
+        val bottomTabs: List<KavehDestination>
+            get() = listOf(
+                Dashboard,
+                Orders,
+                Inventory,
+                Finance,
+                Workers
+            )
     }
 }
