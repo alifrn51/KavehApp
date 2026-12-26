@@ -1,3 +1,32 @@
 <resources>
-    <string name="app_name">KavehApp</string>
+    <string name="app_name">کاوه</string>
+
+    <!-- Navigation Tabs -->
+    <string name="nav_dashboard">داشبورد</string>
+    <string name="nav_orders">سفارش‌ها</string>
+    <string name="nav_inventory">مشتریان و انبار</string>
+    <string name="nav_finance">مالی</string>
+    <string name="nav_workers">کارگران</string>
+    <string name="settings_title">تنظیمات</string>
+
+    <!-- FAB and Quick Actions -->
+    <string name="split_fab_desc">ایجاد سفارش جدید</string>
+    <string name="quick_order_urgent">سفارش فوری</string>
+    <string name="quick_order_stock">سفارش انباری</string>
+
+    <!-- Common UI States -->
+    <string name="state_loading">در حال بارگذاری...</string>
+    <string name="state_empty_title">اطلاعاتی یافت نشد</string>
+    <string name="state_empty_desc">در حال حاضر داده‌ای برای نمایش وجود ندارد.</string>
+    <string name="state_error_title">خطا در دریافت اطلاعات</string>
+    <string name="btn_retry">تلاش مجدد</string>
+    <string name="icon_settings_desc">تنظیمات برنامه</string>
+
+    <!-- Placeholders -->
+    <string name="placeholder_dashboard_desc">نمای کلی کارگاه، وضعیت سفارش‌ها و شاخص‌های مالی</string>
+    <string name="placeholder_orders_desc">مدیریت سفارش‌های خم‌کاری، برش‌کاری و پانچ</string>
+    <string name="placeholder_inventory_desc">مدیریت موجودی مشتریان در ۳ مرحله (ورق خام، کالای ساخته‌شده، ضایعات)</string>
+    <string name="placeholder_finance_desc">حسابداری کارگاه، دریافت‌ها، پرداخت‌ها و تهاتر ۳ جانبه</string>
+    <string name="placeholder_workers_desc">مدیریت کارگران، حضور و غیاب و محاسبه دستمزد</string>
+    <string name="placeholder_settings_desc">پشتیبان‌گیری، تعریف واحدها و مشخصات ورق</string>
 </resources>
