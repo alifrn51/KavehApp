@@ -53,6 +53,11 @@ This skill coexists with `.gemini/skills/compose-kotlin-agent-skills/SKILL.md`. 
 
 Organize source files strictly under `com.kaveh.app`:
 
+### Mandatory Declaration Rule: One Primary Declaration per File
+* **Strict mandate:** Exactly **one primary Class, Interface, Enum, Entity, DAO, UseCase, or Repository Implementation per file**.
+* Never bundle multiple domain models, entities, DAOs, or repository interfaces/implementations into a single Kotlin file.
+* Each file name must match its primary declaration name (e.g., `CustomerModel.kt`, `CustomerEntity.kt`, `CustomerDao.kt`, `CustomerRepository.kt`, `CustomerRepositoryImpl.kt`).
+
 ```text
 com.kaveh.app/
 ├── KavehApplication.kt
