@@ -23,6 +23,7 @@ import androidx.room.PrimaryKey
     ],
     indices = [
         Index(value = ["customerId"], name = "idx_payment_customer"),
+        Index(value = ["invoiceId"], name = "idx_payment_invoice"),
         Index(value = ["paymentDestination"], name = "idx_payment_dest")
     ]
 )

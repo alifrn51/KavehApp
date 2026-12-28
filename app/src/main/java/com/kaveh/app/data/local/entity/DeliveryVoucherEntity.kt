@@ -23,7 +23,8 @@ import androidx.room.PrimaryKey
     ],
     indices = [
         Index(value = ["voucherNumber"], unique = true, name = "idx_voucher_number"),
-        Index(value = ["workOrderId"], name = "idx_voucher_order")
+        Index(value = ["workOrderId"], name = "idx_voucher_order"),
+        Index(value = ["customerId"], name = "idx_voucher_customer")
     ]
 )
 data class DeliveryVoucherEntity(

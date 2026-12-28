@@ -2,6 +2,7 @@ package com.kaveh.app.data.local.entity
 
 import androidx.room.Entity
 import androidx.room.ForeignKey
+import androidx.room.Index
 import androidx.room.PrimaryKey
 
 @Entity(
@@ -13,6 +14,9 @@ import androidx.room.PrimaryKey
             childColumns = ["paymentId"],
             onDelete = ForeignKey.RESTRICT
         )
+    ],
+    indices = [
+        Index(value = ["paymentId"], name = "idx_attachment_payment")
     ]
 )
 data class AttachmentReceiptEntity(

@@ -3,8 +3,8 @@ package com.kaveh.app.data.repository
 import com.kaveh.app.core.util.AppError
 import com.kaveh.app.core.util.AppResult
 import com.kaveh.app.data.local.dao.*
-import com.kaveh.app.data.local.entity.InventoryLedgerEntryEntity
-import com.kaveh.app.data.local.entity.LedgerEntryEntity
+import com.kaveh.app.data.local.entity.*
+import com.kaveh.app.data.repository.*
 import com.kaveh.app.di.IoDispatcher
 import com.kaveh.app.domain.calculator.PayrollCalculator
 import com.kaveh.app.domain.model.*
@@ -372,7 +372,7 @@ class PayrollRepositoryImpl @Inject constructor(
                 val settlements = mutableListOf<PayrollSettlementModel>()
 
                 for (emp in employees) {
-                    val calcResult = if (emp.wageType == WageType.DAILY) {
+                    val calcResult = if (emp.wageType == WageType.DAILY.name) {
                         PayrollCalculator.calculateDailyWorkerSalary(
                             dailyRate = emp.baseRate,
                             attendedDays = 22,

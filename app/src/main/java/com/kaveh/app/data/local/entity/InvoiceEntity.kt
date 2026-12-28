@@ -23,7 +23,8 @@ import androidx.room.PrimaryKey
     ],
     indices = [
         Index(value = ["invoiceNumber"], unique = true, name = "idx_invoice_number"),
-        Index(value = ["customerId"], name = "idx_invoice_customer")
+        Index(value = ["customerId"], name = "idx_invoice_customer"),
+        Index(value = ["workOrderId"], name = "idx_invoice_work_order")
     ]
 )
 data class InvoiceEntity(

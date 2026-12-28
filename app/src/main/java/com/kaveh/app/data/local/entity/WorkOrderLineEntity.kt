@@ -21,7 +21,10 @@ import androidx.room.PrimaryKey
             onDelete = ForeignKey.RESTRICT
         )
     ],
-    indices = [Index(value = ["workOrderId"], name = "idx_order_line_order_id")]
+    indices = [
+        Index(value = ["workOrderId"], name = "idx_order_line_order_id"),
+        Index(value = ["materialSpecId"], name = "idx_order_line_spec_id")
+    ]
 )
 data class WorkOrderLineEntity(
     @PrimaryKey(autoGenerate = true) val id: Long = 0,

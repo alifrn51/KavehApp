@@ -23,6 +23,7 @@ import androidx.room.PrimaryKey
     ],
     indices = [
         Index(value = ["customerId"], name = "idx_inv_ledger_cust"),
+        Index(value = ["materialSpecId"], name = "idx_inv_ledger_spec"),
         Index(value = ["referenceType", "referenceId"], name = "idx_inv_ledger_ref")
     ]
 )

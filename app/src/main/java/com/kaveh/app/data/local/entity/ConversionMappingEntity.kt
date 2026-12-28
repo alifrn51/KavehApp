@@ -2,6 +2,7 @@ package com.kaveh.app.data.local.entity
 
 import androidx.room.Entity
 import androidx.room.ForeignKey
+import androidx.room.Index
 import androidx.room.PrimaryKey
 
 @Entity(
@@ -19,6 +20,10 @@ import androidx.room.PrimaryKey
             childColumns = ["rawSheetInventoryId"],
             onDelete = ForeignKey.RESTRICT
         )
+    ],
+    indices = [
+        Index(value = ["workOrderId"], name = "idx_conv_work_order"),
+        Index(value = ["rawSheetInventoryId"], name = "idx_conv_raw_inventory")
     ]
 )
 data class ConversionMappingEntity(

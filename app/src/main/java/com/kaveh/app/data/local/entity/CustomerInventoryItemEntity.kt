@@ -21,7 +21,10 @@ import androidx.room.PrimaryKey
             onDelete = ForeignKey.RESTRICT
         )
     ],
-    indices = [Index(value = ["customerId", "materialSpecId", "stage"], name = "idx_cust_inv_cust_spec_stage")]
+    indices = [
+        Index(value = ["customerId", "materialSpecId", "stage"], name = "idx_cust_inv_cust_spec_stage"),
+        Index(value = ["materialSpecId"], name = "idx_cust_inv_spec")
+    ]
 )
 data class CustomerInventoryItemEntity(
     @PrimaryKey(autoGenerate = true) val id: Long = 0,
