@@ -24,7 +24,7 @@ object DatabaseModule {
             context,
             KavehDatabase::class.java,
             "kaveh_database.db"
-        ).fallbackToDestructiveMigration().build()
+        ).fallbackToDestructiveMigration(dropAllTables = true).build()
     }
 
     @Provides
