@@ -53,6 +53,7 @@ dependencies {
     implementation(libs.androidx.hilt.navigation)
     implementation(libs.hilt.android)
     ksp(libs.hilt.compiler)
+    ksp(libs.kotlinMetadataJvm)
     implementation(libs.androidx.room.runtime)
     implementation(libs.androidx.room.ktx)
     ksp(libs.androidx.room.compiler)
