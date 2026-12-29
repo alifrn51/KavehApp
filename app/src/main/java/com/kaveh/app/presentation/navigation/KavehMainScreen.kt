@@ -5,7 +5,7 @@ import androidx.compose.animation.fadeIn
 import androidx.compose.animation.fadeOut
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.Add
+import androidx.compose.material.icons.rounded.Add
 import androidx.compose.material3.ExtendedFloatingActionButton
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
@@ -85,7 +85,7 @@ fun KavehMainScreen(
                             },
                             icon = {
                                 Icon(
-                                    imageVector = tab.icon,
+                                    imageVector = if (selected) tab.selectedIcon else tab.unselectedIcon,
                                     contentDescription = stringResource(id = tab.titleRes)
                                 )
                             },
@@ -115,7 +115,7 @@ fun KavehMainScreen(
                     onClick = { /* Split FAB UI Placeholder */ },
                     icon = {
                         Icon(
-                            imageVector = Icons.Default.Add,
+                            imageVector = Icons.Rounded.Add,
                             contentDescription = null
                         )
                     },

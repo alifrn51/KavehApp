@@ -202,9 +202,9 @@ RAW_SHEET = FINISHED_GOOD + REUSABLE_SCRAP + PROCESS_LOSS
 * `lossError` — `PROCESS_LOSS`, cancellations, negative validation alerts
 * `offsetIndigo` — 3-way offsetting payments (`EMPLOYEE` / `THIRD_PARTY`)
 
-### 6.3 Typography (`Vazirmatn` + Tabular Numerals)
+### 6.3 Typography (`IRANSansX (FaNum)` + Tabular Numerals)
 
-* Use **`Vazirmatn`** across all text styles in `Typography`.
+* Use **`IRANSansX (FaNum)`** across all text styles in `Typography`.
 * **Mandatory `fontFeatureSettings = "tnum"`** on **every** monetary amount, weight, sheet count, balance, invoice/voucher number, percentage, date counter, and KPI figure so digits align cleanly in tables, lists, and animated updates.
 
 ### 6.4 Reusable Stateless Design System Wrappers (`presentation/designsystem/components/`)
