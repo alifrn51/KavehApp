@@ -26,7 +26,7 @@ import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.compose.rememberNavController
 import com.kaveh.app.R
 import com.kaveh.app.presentation.designsystem.components.KavehTopBar
-import com.kaveh.app.presentation.feature.dashboard.DashboardScreen
+import com.kaveh.app.presentation.feature.dashboard.DashboardRoute
 import com.kaveh.app.presentation.feature.finance.FinanceScreen
 import com.kaveh.app.presentation.feature.inventory.InventoryScreen
 import com.kaveh.app.presentation.feature.orders.OrdersScreen
@@ -134,12 +134,12 @@ fun KavehMainScreen(
             modifier = Modifier.padding(innerPadding)
         ) {
             composable(KavehDestination.Dashboard.route) {
-                DashboardScreen(
-                    onUrgentOrderClick = {
+                DashboardRoute(
+                    onNavigateToOrders = {
                         navController.navigate(KavehDestination.Orders.route)
                     },
-                    onStockOrderClick = {
-                        navController.navigate(KavehDestination.Orders.route)
+                    onNavigateToSettings = {
+                        navController.navigate(KavehDestination.Settings.route)
                     }
                 )
             }
