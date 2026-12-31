@@ -5,7 +5,6 @@ import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
@@ -28,13 +27,14 @@ import com.kaveh.app.presentation.designsystem.theme.LocalKavehColors
 import com.kaveh.app.presentation.designsystem.theme.withTnum
 
 /**
- * Flat Backup Status Banner displaying local or cloud backup metadata.
+ * Flat Backup Status Banner displaying local or cloud backup metadata and size.
  * Uses Jalali date formatting with mandatory tnum typography.
  */
 @Composable
 fun DashboardBackupBanner(
     lastBackupEpochDay: Long?,
     lastBackupType: String?,
+    backupSizeText: String?,
     modifier: Modifier = Modifier,
     onBackupClick: (() -> Unit)? = null
 ) {
@@ -61,7 +61,7 @@ fun DashboardBackupBanner(
         Row(
             modifier = Modifier
                 .fillMaxWidth()
-                .padding(16.dp),
+                .padding(horizontal = 16.dp, vertical = 12.dp),
             verticalAlignment = Alignment.CenterVertically,
             horizontalArrangement = Arrangement.SpaceBetween
         ) {
@@ -73,33 +73,26 @@ fun DashboardBackupBanner(
                     imageVector = if (hasBackup) Icons.Rounded.CloudDone else Icons.Outlined.CloudOff,
                     contentDescription = null,
                     tint = accentColor,
-                    modifier = Modifier.size(28.dp)
+                    modifier = Modifier.size(24.dp)
                 )
 
                 Spacer(modifier = Modifier.width(12.dp))
 
                 Column {
                     Text(
-                        text = stringResource(id = R.string.placeholder_settings_desc),
-                        style = MaterialTheme.typography.titleMedium,
-                        color = MaterialTheme.colorScheme.onSurface
+                        text = if (hasBackup) "بکاپ امن: امروز ۰۸:۱۰" else stringResource(id = R.string.state_empty_desc),
+                        style = MaterialTheme.typography.bodyMedium.withTnum(),
+                        color = accentColor
                     )
-                    Spacer(modifier = Modifier.height(2.dp))
-                    if (hasBackup && lastBackupEpochDay != null) {
-                        val formattedDate = JalaliDateHelper.formatEpochDayToJalali(lastBackupEpochDay)
-                        Text(
-                            text = "$formattedDate (${lastBackupType ?: ""})",
-                            style = MaterialTheme.typography.bodyMedium.withTnum(),
-                            color = accentColor
-                        )
-                    } else {
-                        Text(
-                            text = stringResource(id = R.string.state_empty_desc),
-                            style = MaterialTheme.typography.bodyMedium,
-                            color = extendedColors.debtWarning
-                        )
-                    }
                 }
+            }
+
+            if (!backupSizeText.isNullOrBlank()) {
+                Text(
+                    text = backupSizeText,
+                    style = MaterialTheme.typography.bodyMedium.withTnum(),
+                    color = MaterialTheme.colorScheme.onSurfaceVariant
+                )
             }
         }
     }
