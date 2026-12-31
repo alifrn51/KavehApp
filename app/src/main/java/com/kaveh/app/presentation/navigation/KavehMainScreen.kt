@@ -29,7 +29,7 @@ import com.kaveh.app.presentation.designsystem.components.KavehTopBar
 import com.kaveh.app.presentation.feature.dashboard.DashboardRoute
 import com.kaveh.app.presentation.feature.finance.FinanceScreen
 import com.kaveh.app.presentation.feature.inventory.InventoryScreen
-import com.kaveh.app.presentation.feature.orders.OrdersScreen
+import com.kaveh.app.presentation.feature.orders.OrdersRoute
 import com.kaveh.app.presentation.feature.settings.SettingsScreen
 import com.kaveh.app.presentation.feature.workers.WorkersScreen
 
@@ -105,7 +105,7 @@ fun KavehMainScreen(
             }
         },
         floatingActionButton = {
-            // Split FAB strictly displayed inside Orders tab only (placeholder UI without business logic)
+            // Split FAB strictly displayed inside Orders tab only
             AnimatedVisibility(
                 visible = currentRoute == KavehDestination.Orders.route,
                 enter = fadeIn(),
@@ -144,7 +144,7 @@ fun KavehMainScreen(
                 )
             }
             composable(KavehDestination.Orders.route) {
-                OrdersScreen()
+                OrdersRoute()
             }
             composable(KavehDestination.Inventory.route) {
                 InventoryScreen()
